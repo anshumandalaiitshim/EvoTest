@@ -1,0 +1,28 @@
+EvoTest/
+├── .github/
+├── docs/
+│   ├── User-Manual.pdf
+│   ├── User-Guide.pdf
+│   ├── Why-EvoTest.pdf
+│   ├── DEMO.md
+│   └── GITHUB.md
+├── EvoTest-data/
+│   ├── cases.csv
+│   ├── runs.json
+│   ├── catalog.json
+│   └── Generation scripts
+├── index.html
+├── app.js
+├── core.js
+├── library.js
+├── benchmark.js
+├── start.py
+├── verify.cjs
+├── README.md
+├── AUTHORS.md
+├── LICENSE
+├── NOTICE
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CHANGELOG.md
+└── Configuration files
