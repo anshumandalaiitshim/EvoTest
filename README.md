@@ -1,4 +1,7 @@
 # EvoTest
+Problem statement 4. Adversarial Test Design and Offline Solution Validation Framework 
+Our solution: EvoTest searches for inputs that make a faulty algorithm disagree with a reference implementation. It shrinks the first failing input so a reviewer can explain the mistake and add a regression test.
+
 
 I Request Everyone to download the Zip File , extract it then click on Index.html to run the project
  
