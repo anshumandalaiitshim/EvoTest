@@ -1,4 +1,6 @@
 # EvoTest
+
+I Request Everyone to download the Zip File , extract it then click on Index.html to run the project
  
 **Offline localhost** — Run `py start.py` on Windows or `python3 start.py` on macOS/Linux from this folder. Python 3.8+ opens the app at http://127.0.0.1:8000/ or prints an available port if busy. Press Ctrl+C to stop. No downloads or online services are required. Without Python, open index.html directly.
 
